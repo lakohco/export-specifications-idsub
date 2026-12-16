@@ -1,0 +1,263 @@
+{
+  "schema_version": "2026.1",
+  "entity": {
+    "name": "Lakoh Corporation",
+    "established": 2024,
+    "commercial_principal": "Erki Riant",
+    "website": "https://lakoh.tech",
+    "github": "https://github.com/lakohco",
+    "email": "office@lakoh.tech",
+    "phone": "+62 821-3210-7287",
+    "outbound_hub": {
+      "port_name": "Port of Tanjung Perak",
+      "city": "Surabaya",
+      "province": "East Java",
+      "country": "Indonesia",
+      "un_locode": "IDSUB"
+    }
+  },
+  "trade_governance": {
+    "incoterms": "International Chamber of Commerce (ICC) Incoterms 2020 — Free On Board (FOB IDSUB) / Cost, Insurance, and Freight (CIF)",
+    "inspection": "Accredited Independent Pre-Shipment Certificate of Weight and Quality (COW/COQ) & Certificate of Analysis (COA)",
+    "payment_terms": [
+      "Irrevocable Confirmed Letter of Credit (L/C) at Sight",
+      "30/70 Telegraphic Transfer (T/T)"
+    ],
+    "rfq_turnaround": "Formal Full Corporate Offer (FCO) / Soft Corporate Offer (SCO) issued within 24 hours upon receipt of Letter of Intent (LOI) or Irrevocable Corporate Purchase Order (ICPO)"
+  },
+  "reference_documents": [
+    {
+      "title": "Export Commodities Dossier 2026 (12 Pages)",
+      "path": "docs/Lakoh_Corporation_Export_Commodities_Dossier_2026_IDSUB_12p.pdf"
+    },
+    {
+      "title": "Commodities Technical Index 2026 (7 Pages)",
+      "path": "docs/Lakoh_Corporation_Commodities_Index_2026_IDSUB_7p.pdf"
+    },
+    {
+      "title": "Export Commodities List Flyer 2026 (4 Pages)",
+      "path": "docs/Lakoh_Corporation_Export_List_Flyer_2026_IDSUB_4p.pdf"
+    }
+  ],
+  "commodities": [
+    {
+      "id": "01-industrial-silica-sand",
+      "code": "01",
+      "name": "Industrial Silica Sand (Quartz Feedstock)",
+      "category": "Industrial Minerals",
+      "hs_code": "2505.10.00",
+      "unspsc": "11111600",
+      "cas_number": "14808-60-7",
+      "key_specifications": {
+        "SiO2_dry_basis": ">= 99.20% to 99.65%",
+        "Fe2O3_max": "<= 0.015% (150 ppm)",
+        "Al2O3": "0.15% to 0.35%",
+        "TiO2": "0.010% to 0.020%",
+        "loss_on_ignition_LOI": "<= 0.20%",
+        "moisture": "< 0.50%",
+        "particle_size_ASTM_E11": "Mesh 20-40, 40-70, 70-140, 325"
+      },
+      "spec_summary": "SiO2 >= 99.20-99.65% (dry basis); Fe2O3 <= 0.015% (150 ppm); Al2O3 0.15-0.35%; TiO2 0.010-0.020%; LOI <= 0.20%; Moisture < 0.50%; ASTM E11 Mesh 20-40, 40-70, 70-140, 325",
+      "monthly_capacity": "10,000-30,000 MT/month",
+      "packaging_and_modality": "300ft Cargo Barge (5,000-8,000 MT) or 1.2 MT Flexible Intermediate Bulk Container (FIBC) Jumbo Bags in 20ft Full Container Load (FCL)",
+      "applications": [
+        "Solar Photovoltaic Glass",
+        "Float Glass",
+        "Foundry Casting",
+        "Water Filtration Media",
+        "Industrial Ceramics"
+      ]
+    },
+    {
+      "id": "02-biogenic-amorphous-nano-silica-rha",
+      "code": "02",
+      "name": "Biogenic Amorphous Nano-Silica (Rice Husk Ash / RHA)",
+      "category": "Circular & Specialty Minerals",
+      "hs_code": "2621.90.00 / 2811.22.00",
+      "unspsc": "11111600",
+      "cas_number": "69012-64-2",
+      "key_specifications": {
+        "amorphous_SiO2": ">= 90% to 95% (100% non-crystalline by X-Ray Diffraction)",
+        "BET_surface_area": "40 to 80 m2/g",
+        "particle_size_D50": "5 to 15 micrometers",
+        "loss_on_ignition_LOI": "<= 3.0%"
+      },
+      "spec_summary": "Amorphous SiO2 >= 90-95% (100% non-crystalline XRD); BET 40-80 m2/g; D50 5-15 um; LOI <= 3.0%",
+      "monthly_capacity": "500-2,000 MT/month",
+      "packaging_and_modality": "25 kg Valve Bags in 40ft High Cube (HC) Full Container Load (FCL)",
+      "applications": [
+        "Ultra-High-Performance Concrete (UHPC)",
+        "Green Tire Rubber Reinforcement",
+        "Refractory Insulation",
+        "Specialty Coatings"
+      ]
+    },
+    {
+      "id": "03-calcium-carbonate-and-quicklime",
+      "code": "03",
+      "name": "Calcium Carbonate (GCC/PCC) & Industrial Quicklime (CaO)",
+      "category": "Industrial Minerals",
+      "hs_code": "2836.50.10 / 2522.10.00",
+      "unspsc": "11111600",
+      "cas_number": "471-34-1",
+      "key_specifications": {
+        "CaCO3_purity": ">= 96.5% to 98.8%",
+        "CaO_active_content": ">= 53.5% to 55.0%",
+        "whiteness": ">= 92% to 96%",
+        "fineness": "Mesh 100 to 2500"
+      },
+      "spec_summary": "CaCO3 >= 96.5-98.8%; CaO >= 53.5-55.0%; Whiteness >= 92-96%; Mesh 100-2500",
+      "monthly_capacity": "5,000-20,000 MT/month",
+      "packaging_and_modality": "Flexible Intermediate Bulk Container (FIBC) Jumbo Bags or Bulk Vessel",
+      "applications": [
+        "Paper & Polymer Fillers",
+        "Steelmaking Flux",
+        "Flue Gas Desulfurization",
+        "Water Treatment",
+        "Paints & Coatings"
+      ]
+    },
+    {
+      "id": "04-eco-pozzolanic-faba-and-bricks",
+      "code": "04",
+      "name": "Eco-Pozzolanic Fly Ash & Bottom Ash (FABA) & Structural Bricks",
+      "category": "Circular Construction Materials",
+      "hs_code": "6815.99.00 / 2621.90.00",
+      "unspsc": "30102400",
+      "cas_number": "N/A (Pozzolanic Mineral Blend)",
+      "key_specifications": {
+        "compressive_strength_ASTM_C62": "100 to 150 kg/cm2",
+        "water_absorption": "<= 12.0%",
+        "pozzolanic_activity_28_day": ">= 85%",
+        "regulatory_classification": "Non-Hazardous Material under Indonesian Government Regulation PP 22/2021"
+      },
+      "spec_summary": "Compressive Strength 100-150 kg/cm2 (ASTM C62); Water Absorption <= 12.0%; Pozzolanic Activity >= 85% (28-day); Non-Hazardous PP 22/2021",
+      "monthly_capacity": "5,000-20,000 units/month or Bulk Tonnage",
+      "packaging_and_modality": "Palletized Structural Units or Bulk Cargo",
+      "applications": [
+        "Low-Carbon Blended Cement",
+        "Marine & Civil Infrastructure",
+        "Precast Structural Masonry"
+      ]
+    },
+    {
+      "id": "05-metallurgical-coconut-biocarbon-and-briquettes",
+      "code": "05",
+      "name": "Metallurgical Coconut Biocarbon (EU CBAM) & Charcoal Briquettes",
+      "category": "Metallurgical Carbon & Bio-Energy",
+      "hs_code": "4402.20.00 / 4402.90.10",
+      "unspsc": "15101505",
+      "cas_number": "7440-44-0",
+      "key_specifications": {
+        "fixed_carbon_dry_basis": "80% to 85%",
+        "ash_content": "<= 2.2% (Metallurgical) / < 2.5% (Briquettes)",
+        "gross_calorific_value_GCV": "> 7,500 kcal/kg",
+        "sulfur": "< 0.03%",
+        "phosphorus": "< 0.005%",
+        "moisture": "<= 5.0%",
+        "lump_size": "20-80 mm",
+        "briquette_burn_time": "> 2.5 hours (Shisha / Barbecue Grade)"
+      },
+      "spec_summary": "Fixed Carbon 80-85% (dry); Ash <= 2.2%; GCV > 7,500 kcal/kg; Sulfur < 0.03%; Phosphorus < 0.005%; Moisture <= 5.0%; 20-80 mm lump; Briquettes burn > 2.5 hrs",
+      "monthly_capacity": "1,000-3,000 MT/month (Biocarbon); 100-300 MT/month (Briquettes)",
+      "packaging_and_modality": "Flexible Intermediate Bulk Container (FIBC) / Polypropylene (PP) Bags; 20ft / 40ft High Cube (HC) Full Container Load (FCL)",
+      "applications": [
+        "Electric Arc Furnace (EAF) Steelmaking Recarburizer",
+        "Silicon & Ferroalloy Smelting (EU CBAM Decarbonization)",
+        "Activated Carbon Feedstock",
+        "Commercial Shisha & Barbecue Fuel"
+      ]
+    },
+    {
+      "id": "06-industrial-biomass-wood-pellets",
+      "code": "06",
+      "name": "Industrial Biomass Wood Pellets",
+      "category": "Renewable Bio-Energy",
+      "hs_code": "4401.31.00",
+      "unspsc": "15101506",
+      "cas_number": "N/A (Lignocellulosic Biomass)",
+      "key_specifications": {
+        "gross_calorific_value_GCV": ">= 4,200 to 4,600 kcal/kg",
+        "moisture": "<= 8.0%",
+        "ash_content": "<= 1.5%",
+        "pellet_diameter": "6 mm / 8 mm",
+        "target_standards": "Japan METI Feed-in Tariff (FIT) & South Korea Renewable Portfolio Standard (RPS)"
+      },
+      "spec_summary": "GCV >= 4,200-4,600 kcal/kg; Moisture <= 8.0%; Ash <= 1.5%; Diameter 6 mm / 8 mm; Japan METI FIT & South Korea RPS compliant",
+      "monthly_capacity": "2,000-10,000 MT/month",
+      "packaging_and_modality": "Flexible Intermediate Bulk Container (FIBC) Jumbo Bags or Bulk Vessel",
+      "applications": [
+        "Utility Coal Co-Firing Power Plants",
+        "Industrial Steam Boilers",
+        "District Heating"
+      ]
+    },
+    {
+      "id": "07-iscc-ready-used-cooking-oil-uco",
+      "code": "07",
+      "name": "ISCC-Ready Used Cooking Oil (UCO)",
+      "category": "Biofuel Feedstock",
+      "hs_code": "1518.00.00 (ex 1518.00.14 / 1518.00.19 / 1518.00.32)",
+      "unspsc": "15101500",
+      "cas_number": "N/A (Waste Lipid Feedstock)",
+      "key_specifications": {
+        "free_fatty_acid_FFA": "<= 3.0% to 5.0%",
+        "moisture_and_impurities_MI": "<= 1.5%",
+        "iodine_value_IV": "50 to 65 g I2/100g",
+        "sulfur_max": "<= 50 ppm",
+        "certification_pathway": "International Sustainability & Carbon Certification (ISCC EU) Ready for Hydrotreated Vegetable Oil (HVO) & Sustainable Aviation Fuel (SAF)"
+      },
+      "spec_summary": "FFA <= 3.0-5.0%; M&I <= 1.5%; IV 50-65 g I2/100g; Sulfur <= 50 ppm; HVO/SAF ISCC EU Ready",
+      "monthly_capacity": "500-2,500 MT/month",
+      "packaging_and_modality": "20ft Flexitank (21.5 MT net per Full Container Load) or ISO-Tank",
+      "applications": [
+        "Hydrotreated Vegetable Oil (HVO) Renewable Diesel",
+        "Sustainable Aviation Fuel (SAF)",
+        "Biodiesel Methyl Ester (UCOME)"
+      ]
+    },
+    {
+      "id": "08-agricultural-dolomite-and-rock-phosphate",
+      "code": "08",
+      "name": "Agricultural Dolomite & Natural Rock Phosphate",
+      "category": "Agro-Minerals",
+      "hs_code": "2518.10.00 / 3101.00.00 / 2510.20.00",
+      "unspsc": "11111600",
+      "cas_number": "16389-88-1",
+      "key_specifications": {
+        "MgO": "18% to 22%",
+        "CaO": "30% to 34%",
+        "fineness": "Mesh 80 to 100"
+      },
+      "spec_summary": "MgO 18-22%; CaO 30-34%; Mesh 80-100",
+      "monthly_capacity": "2,000-10,000 MT/month",
+      "packaging_and_modality": "50 kg Polypropylene (PP) Bags, 1.2 MT Flexible Intermediate Bulk Container (FIBC), or Bulk Vessel",
+      "applications": [
+        "Plantation Soil pH Neutralization",
+        "NPK Compound Fertilizer Feedstock",
+        "Aquaculture Pond Conditioning"
+      ]
+    },
+    {
+      "id": "09-east-java-specialty-green-coffee",
+      "code": "09",
+      "name": "East Java Specialty Green Coffee (Java Ijen-Raung)",
+      "category": "Specialty Agro-Origin",
+      "hs_code": "0901.11.10",
+      "unspsc": "50201706",
+      "cas_number": "N/A (Botanical Origin: Coffea arabica / Coffea canephora)",
+      "key_specifications": {
+        "grade": "Arabica Specialty Coffee Association (SCA) 84+ & Fine Robusta Grade 1 Export",
+        "moisture": "<= 11% to 12%",
+        "screen_size": "Screen 16 to 18"
+      },
+      "spec_summary": "Arabica SCA 84+ & Fine Robusta Grade 1 Export; Moisture <= 11-12%; Screen 16-18",
+      "monthly_capacity": "Full Container Load (20ft FCL) Seasonal Allocation",
+      "packaging_and_modality": "20ft Full Container Load (FCL) in GrainPro Hermetic 60 kg Jute Sacks",
+      "applications": [
+        "Specialty Commercial Roasters",
+        "Single-Origin Espresso & Filter Blends"
+      ]
+    }
+  ]
+}
