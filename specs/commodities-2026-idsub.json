@@ -1,5 +1,5 @@
 {
-  "schema_version": "2026.1",
+  "schema_version": "2026.2",
   "entity": {
     "name": "Lakoh Corporation",
     "established": 2024,
@@ -66,7 +66,8 @@
         "Foundry Casting",
         "Water Filtration Media",
         "Industrial Ceramics"
-      ]
+      ],
+      "classification_standard": "ASTM E11 Quartz Silica"
     },
     {
       "id": "02-biogenic-amorphous-nano-silica-rha",
@@ -90,7 +91,8 @@
         "Green Tire Rubber Reinforcement",
         "Refractory Insulation",
         "Specialty Coatings"
-      ]
+      ],
+      "classification_standard": "Amorphous Silica (XRD Non-Crystalline)"
     },
     {
       "id": "03-calcium-carbonate-and-quicklime",
@@ -99,7 +101,7 @@
       "category": "Industrial Minerals",
       "hs_code": "2836.50.10 / 2522.10.00",
       "unspsc": "11111600",
-      "cas_number": "471-34-1",
+      "cas_number": "471-34-1 / 1305-78-8",
       "key_specifications": {
         "CaCO3_purity": ">= 96.5% to 98.8%",
         "CaO_active_content": ">= 53.5% to 55.0%",
@@ -115,7 +117,8 @@
         "Flue Gas Desulfurization",
         "Water Treatment",
         "Paints & Coatings"
-      ]
+      ],
+      "classification_standard": "Industrial CaCO3 (GCC/PCC) & CaO"
     },
     {
       "id": "04-eco-pozzolanic-faba-and-bricks",
@@ -124,7 +127,7 @@
       "category": "Circular Construction Materials",
       "hs_code": "6815.99.00 / 2621.90.00",
       "unspsc": "30102400",
-      "cas_number": "N/A (Pozzolanic Mineral Blend)",
+      "cas_number": "68131-74-8",
       "key_specifications": {
         "compressive_strength_ASTM_C62": "100 to 150 kg/cm2",
         "water_absorption": "<= 12.0%",
@@ -138,7 +141,8 @@
         "Low-Carbon Blended Cement",
         "Marine & Civil Infrastructure",
         "Precast Structural Masonry"
-      ]
+      ],
+      "classification_standard": "ASTM C62 / Non-Hazardous PP 22/2021"
     },
     {
       "id": "05-metallurgical-coconut-biocarbon-and-briquettes",
@@ -166,7 +170,8 @@
         "Silicon & Ferroalloy Smelting (EU CBAM Decarbonization)",
         "Activated Carbon Feedstock",
         "Commercial Shisha & Barbecue Fuel"
-      ]
+      ],
+      "classification_standard": "EU CBAM Metallurgical Biocarbon"
     },
     {
       "id": "06-industrial-biomass-wood-pellets",
@@ -175,7 +180,7 @@
       "category": "Renewable Bio-Energy",
       "hs_code": "4401.31.00",
       "unspsc": "15101506",
-      "cas_number": "N/A (Lignocellulosic Biomass)",
+      "cas_number": null,
       "key_specifications": {
         "gross_calorific_value_GCV": ">= 4,200 to 4,600 kcal/kg",
         "moisture": "<= 8.0%",
@@ -190,7 +195,8 @@
         "Utility Coal Co-Firing Power Plants",
         "Industrial Steam Boilers",
         "District Heating"
-      ]
+      ],
+      "classification_standard": "ISO 17225-2 / Japan METI FIT / South Korea RPS"
     },
     {
       "id": "07-iscc-ready-used-cooking-oil-uco",
@@ -199,7 +205,7 @@
       "category": "Biofuel Feedstock",
       "hs_code": "1518.00.00 (ex 1518.00.14 / 1518.00.19 / 1518.00.32)",
       "unspsc": "15101500",
-      "cas_number": "N/A (Waste Lipid Feedstock)",
+      "cas_number": null,
       "key_specifications": {
         "free_fatty_acid_FFA": "<= 3.0% to 5.0%",
         "moisture_and_impurities_MI": "<= 1.5%",
@@ -214,7 +220,8 @@
         "Hydrotreated Vegetable Oil (HVO) Renewable Diesel",
         "Sustainable Aviation Fuel (SAF)",
         "Biodiesel Methyl Ester (UCOME)"
-      ]
+      ],
+      "classification_standard": "ISCC EU / RED II Waste Lipid Feedstock"
     },
     {
       "id": "08-agricultural-dolomite-and-rock-phosphate",
@@ -223,7 +230,7 @@
       "category": "Agro-Minerals",
       "hs_code": "2518.10.00 / 3101.00.00 / 2510.20.00",
       "unspsc": "11111600",
-      "cas_number": "16389-88-1",
+      "cas_number": "16389-88-1 / 7758-87-4",
       "key_specifications": {
         "MgO": "18% to 22%",
         "CaO": "30% to 34%",
@@ -236,7 +243,8 @@
         "Plantation Soil pH Neutralization",
         "NPK Compound Fertilizer Feedstock",
         "Aquaculture Pond Conditioning"
-      ]
+      ],
+      "classification_standard": "Agricultural Dolomite & Natural Rock Phosphate"
     },
     {
       "id": "09-east-java-specialty-green-coffee",
@@ -245,7 +253,7 @@
       "category": "Specialty Agro-Origin",
       "hs_code": "0901.11.10",
       "unspsc": "50201706",
-      "cas_number": "N/A (Botanical Origin: Coffea arabica / Coffea canephora)",
+      "cas_number": null,
       "key_specifications": {
         "grade": "Arabica Specialty Coffee Association (SCA) 84+ & Fine Robusta Grade 1 Export",
         "moisture": "<= 11% to 12%",
@@ -257,7 +265,8 @@
       "applications": [
         "Specialty Commercial Roasters",
         "Single-Origin Espresso & Filter Blends"
-      ]
+      ],
+      "classification_standard": "Coffea arabica / Coffea canephora (SCA / SNI)"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Lakoh Corporation — Export Commodities Specifications (UN/LOCODE: IDSUB)
 
-> Official machine-readable export specifications, Harmonized System (HS) classifications, Chemical Abstracts Service (CAS) registry numbers, and X-Ray Fluorescence (XRF) assay tolerances published by Lakoh Corporation (Est. 2024; Commercial Principal: Erki Riant). All bulk barge and containerized shipments consolidate via Port of Tanjung Perak, Surabaya, East Java, Indonesia (UN/LOCODE: IDSUB) under International Chamber of Commerce (ICC) Incoterms 2020.
+> Official machine-readable export specifications, Harmonized System (HS) classifications, Chemical Abstracts Service (CAS) registry numbers, international biomass/biofuel/botanical standards, and X-Ray Fluorescence (XRF) assay tolerances published by Lakoh Corporation (Est. 2024; Commercial Principal: Erki Riant). All bulk barge and containerized shipments consolidate via Port of Tanjung Perak, Surabaya, East Java, Indonesia (UN/LOCODE: IDSUB) under International Chamber of Commerce (ICC) Incoterms 2020.
 
 ## Canonical Entity
 - Organization: Lakoh Corporation
@@ -8,14 +8,17 @@
 - Outbound Hub: Port of Tanjung Perak, Surabaya, East Java, Indonesia (UN/LOCODE: IDSUB)
 - Website: https://lakoh.tech
 - GitHub: https://github.com/lakohco
+- Repository: https://github.com/lakohco/export-specifications-idsub
 - Trade Desk: office@lakoh.tech | +62 821-3210-7287
 
-## Structured Data & Knowledge Graph
-- [Entity Knowledge Graph (JSON-LD)](entity-graph.jsonld): Schema.org Organization, Person (Erki Riant), and OfferCatalog definitions.
-- [2026 Export Commodities Dataset (JSON)](specs/commodities-2026-idsub.json): Full quantitative specifications, XRF tolerances, monthly capacity, and packaging modalities for all 9 export commodity lines.
-- [2026 Export Commodities Matrix (CSV)](specs/commodities-2026-idsub.csv): Flat tabular index of HS codes, UNSPSC codes, CAS numbers, and technical parameters.
+## Structured Data & Knowledge Graph (Direct Raw Endpoints)
+- [Entity Knowledge Graph (JSON-LD)](https://raw.githubusercontent.com/lakohco/export-specifications-idsub/main/entity-graph.jsonld): Schema.org Organization, Person (Erki Riant), and OfferCatalog definitions.
+- [2026 Export Commodities Dataset (JSON)](https://raw.githubusercontent.com/lakohco/export-specifications-idsub/main/specs/commodities-2026-idsub.json): Full quantitative specifications, CAS numbers, international standards, XRF tolerances, monthly capacity, and packaging modalities for all 9 export commodity lines.
+- [2026 Export Commodities Matrix (CSV)](https://raw.githubusercontent.com/lakohco/export-specifications-idsub/main/specs/commodities-2026-idsub.csv): Flat tabular index of HS codes, UNSPSC codes, CAS numbers, classification standards, and technical parameters.
+- [Citation Metadata (CFF 1.2.0)](https://raw.githubusercontent.com/lakohco/export-specifications-idsub/main/CITATION.cff): Standardized machine-readable citation record for Lakoh Corporation 2026 export specifications.
 
-## Technical Specification PDFs
-- [Export Commodities Dossier 2026 — 12 Pages (PDF)](docs/Lakoh_Corporation_Export_Commodities_Dossier_2026_IDSUB_12p.pdf): Complete 12-page technical dossier covering industrial minerals, metallurgical coconut biocarbon, biofuel feedstocks, and East Java specialty coffee.
-- [Export Commodities Technical Index 2026 — 7 Pages (PDF)](docs/Lakoh_Corporation_Commodities_Index_2026_IDSUB_7p.pdf): 7-page quantitative HS/CAS/UNSPSC and XRF assay reference sheet.
-- [Export Commodities List Overview 2026 — 4 Pages (PDF)](docs/Lakoh_Corporation_Export_List_Flyer_2026_IDSUB_4p.pdf): 4-page executive commodity matrix and commercial dispatch protocol.
+## Technical Specification PDFs (Release v2026.1)
+- [Release v2026.1 Download Page](https://github.com/lakohco/export-specifications-idsub/releases/tag/v2026.1): Canonical GitHub Release hosting all three verified 2026 PDF documents.
+- [Export Commodities Dossier 2026 — 12 Pages (PDF)](https://github.com/lakohco/export-specifications-idsub/blob/main/docs/Lakoh_Corporation_Export_Commodities_Dossier_2026_IDSUB_12p.pdf): Complete 12-page technical dossier covering industrial minerals, metallurgical coconut biocarbon, biofuel feedstocks, and East Java specialty coffee.
+- [Export Commodities Technical Index 2026 — 7 Pages (PDF)](https://github.com/lakohco/export-specifications-idsub/blob/main/docs/Lakoh_Corporation_Commodities_Index_2026_IDSUB_7p.pdf): 7-page quantitative HS/CAS/UNSPSC and XRF assay reference sheet.
+- [Export Commodities List Overview 2026 — 4 Pages (PDF)](https://github.com/lakohco/export-specifications-idsub/blob/main/docs/Lakoh_Corporation_Export_List_Flyer_2026_IDSUB_4p.pdf): 4-page executive commodity matrix and commercial dispatch protocol.

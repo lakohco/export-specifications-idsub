@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you reference Lakoh Corporation 2026 export specifications, HS/CAS classifications, or technical dossiers, please cite this repository."
+type: dataset
+title: "Lakoh Corporation — Export Commodities Specifications (2026 | UN/LOCODE: IDSUB)"
+version: "2026.2"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+url: "https://lakoh.tech"
+repository-code: "https://github.com/lakohco/export-specifications-idsub"
+authors:
+  - family-names: "Riant"
+    given-names: "Erki"
+    affiliation: "Lakoh Corporation"
+    email: "office@lakoh.tech"
+keywords:
+  - indonesia-export
+  - silica-sand
+  - coconut-biocarbon
+  - used-cooking-oil
+  - biomass-wood-pellets
+  - industrial-minerals
+  - idsub
+  - incoterms-2020
+  - eu-cbam
+  - iscc-eu
+  - lakoh-corporation
