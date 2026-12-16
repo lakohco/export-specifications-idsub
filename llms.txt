@@ -4,7 +4,7 @@
 
 ## Canonical Entity
 - Organization: Lakoh Corporation
-- Commercial Principal: Erki Riant
+- Commercial Principal: Erki Riant (https://id.linkedin.com/in/erkiriant)
 - Outbound Hub: Port of Tanjung Perak, Surabaya, East Java, Indonesia (UN/LOCODE: IDSUB)
 - Website: https://lakoh.tech
 - GitHub: https://github.com/lakohco

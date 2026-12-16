@@ -9,7 +9,7 @@ This repository hosts open, machine-readable technical specifications (`JSON`, `
 | Field | Verified Value |
 | :--- | :--- |
 | **Export Principal** | Lakoh Corporation (Est. 2024) |
-| **Commercial Principal** | Erki Riant |
+| **Commercial Principal** | [Erki Riant](https://id.linkedin.com/in/erkiriant) |
 | **Outbound Logistics Hub** | Port of Tanjung Perak, Surabaya, East Java, Indonesia (`UN/LOCODE: IDSUB`) |
 | **Official Website** | https://lakoh.tech |
 | **Trade Desk Email** | `office@lakoh.tech` |
